@@ -20,7 +20,8 @@
 **Platform**
 - [Arize](https://arize.com/) - The AI Observability and LLM Evaluation Platform
   - **SDKs** - [Python](https://github.com/Arize-ai/client_python), [Java](https://github.com/Arize-ai/client_java), [Go](https://github.com/Arize-ai/client_golang), [R](https://github.com/Arize-ai/client_r)
-  - [Tutorials](https://github.com/Arize-ai/tutorials_python) - Python Notebooks showcasing how to use Arize
+  - [**Skills**](https://github.com/Arize-ai/arize-skills) - Skills that guide AI coding agents to help you add observability, run experiments, and optimize prompts for your LLM applications.
+  - [**Tutorials**](https://github.com/Arize-ai/tutorials_python) - Python Notebooks showcasing how to use Arize
 
 **Open-Source**
 - [arize-phoenix](https://github.com/Arize-ai/phoenix) - AI Observability and Evaluation
